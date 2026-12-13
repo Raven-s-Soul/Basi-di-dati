@@ -32,7 +32,7 @@
 >$`PROJ _{Nome, Cognome} (SEL _{eta > 50} (Persone))`$
 
 >### Select e Null
->$`SEL _{@ > X \quad OR \quad @ \leq X} (Opearando) \neq Operando`$ - `IS NULL` oppure `IS NOT NULL`
+>$`SEL _{ {@} > X \quad OR \quad  {@} \leq X} (Opearando) \neq Operando`$ - `IS NULL` oppure `IS NOT NULL`
 
 >[!CAUTION]
 >## Cardinalità delle proiezioni
