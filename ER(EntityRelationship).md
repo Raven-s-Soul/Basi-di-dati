@@ -40,17 +40,17 @@ A noi interessa nel corso **Analisi/Concettuale** e **Progettazione/Logica**
 >        - Attributo derivabile da altra entità 
 >    - appesantimento degli aggiornamenti
 >    - occupamento di spazio
+>  
+> $$
+> \text{Sol Generale} = C_1 * f_1 + C_2 * f_2 + \dots
+> $$
 > ```math
->     \text {Sol Generale} = \begin{equation}
->     C_1 * f_1 + C_2 * f_2 + \dots
->     \end{equation}
-> ```
-> ```math
-> 
 > \begin{array}{c}
 > R = \text {Read} = x = 1 \\
 > W = \text {Write} = 2x = 2 \quad
 > \end{array}
+> ```
+> ```math
 >\begin{align}
 >\text {No Ridondanza} &= C_a * f_1 + C_b * f_2 + \dots \\
 >\text {Example Ridondanza} &= {R} * f_1 + (R + 2W) * f_2 + \dots
